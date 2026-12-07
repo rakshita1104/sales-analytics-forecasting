@@ -1,0 +1,18 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Generated runtime artifacts (auto-recreated by ETL / app.py)
+data/sales_analytics.db
+data/processed/
+exports/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
